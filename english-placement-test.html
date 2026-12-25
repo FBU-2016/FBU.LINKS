@@ -4,46 +4,134 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="description" content="English Placement Test form for newly registered international students in the English Preparatory Program at Fenerbahçe University.">
+<meta property="og:title" content="English Placement Test | FBU Links">
+<meta property="og:description" content="Read the notes, then open the form.">
+<meta property="og:type" content="website">
 <meta name="theme-color" content="#002D72">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23002D72'/%3E%3Ctext x='16' y='23' font-family='Arial,sans-serif' font-size='20' font-weight='800' fill='%23FFED00' text-anchor='middle'%3EF%3C/text%3E%3C/svg%3E">
 <title>English Placement Test | FBU Links</title>
 <style>
-  :root{--navy:#002D72;--navy-deep:#001a47;--yellow:#FFED00;--ink:#1c2333;--line:#e6e9f0;--bg:#f5f7fb}
+  :root{--navy:#002D72;--navy-deep:#001a47;--yellow:#FFED00;--ink:#1c2333;--grey:#5a6474;--line:#e6e9f0;--bg:#f5f7fb}
   *{box-sizing:border-box;margin:0;padding:0}
-  body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased}
-  header{background:linear-gradient(135deg,var(--navy) 0%,var(--navy-deep) 100%);color:#fff;padding:32px 20px 36px;border-bottom:6px solid var(--yellow)}
-  .inner,main{max-width:820px;margin:0 auto}
-  .back{display:inline-block;color:#fff;font-weight:700;text-decoration:none;padding:10px 0;margin-bottom:14px}
-  .back:hover{text-decoration:underline}
-  h1{font-size:clamp(1.875rem,6vw,2.75rem);font-weight:800;letter-spacing:-.02em;line-height:1.1}
-  .dept{margin-top:10px;font-size:1.0625rem;color:rgba(255,255,255,.8)}
-  main{padding:28px 20px 56px}
-  .note{background:#fff;border:1px solid var(--line);border-left:4px solid var(--yellow);border-radius:14px;padding:20px 22px;margin-bottom:14px;font-size:1.0625rem}
-  .note h2{font-size:1.125rem;color:var(--navy);margin-bottom:6px}
-  .go{display:block;margin-top:24px;padding:18px 22px;background:var(--navy);color:#fff;border-radius:14px;text-align:center;text-decoration:none;font-size:1.1875rem;font-weight:700;line-height:1.35}
-  .go span{display:block;font-size:1rem;font-weight:500;color:var(--yellow)}
-  .go:hover{background:var(--navy-deep)}
-  a:focus-visible{outline:3px solid var(--yellow);outline-offset:3px}
+  html{scrollbar-gutter:stable;overflow-y:scroll}
+  body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55;-webkit-font-smoothing:antialiased}
+  html[dir="rtl"] body{font-family:Tahoma,"Segoe UI",Arial,sans-serif}
+  .wrap,.head-inner{max-width:820px;margin:0 auto}
+  .wrap{padding:0 20px 56px}
+
+  header{background:linear-gradient(135deg,var(--navy) 0%,var(--navy-deep) 100%);color:#fff;padding:52px 20px 46px;border-bottom:6px solid var(--yellow)}
+  .lang-switch{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:26px;direction:ltr}
+  html[dir="rtl"] .lang-switch{justify-content:flex-end}
+  .lang-btn{position:relative;font:700 .875rem/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;letter-spacing:.04em;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);color:rgba(255,255,255,.8);padding:7px 14px;border-radius:999px;cursor:pointer;touch-action:manipulation;transition:background .16s ease,color .16s ease}
+  .lang-btn::after{content:"";position:absolute;inset:-8px -3px}
+  .lang-btn.active{background:var(--yellow);border-color:var(--yellow);color:var(--navy)}
+  .back{display:inline-flex;align-items:center;gap:8px;min-height:44px;color:rgba(255,255,255,.85);font-weight:700;text-decoration:none}
+  .back svg,.go svg{flex:0 0 auto;transition:transform .16s ease}
+  html[dir="rtl"] .back svg,html[dir="rtl"] .go svg{scale:-1 1}
+  h1{font-size:clamp(2.125rem,7vw,3.25rem);font-weight:800;letter-spacing:-.02em;line-height:1.08;margin-top:6px;text-wrap:balance}
+  html[dir="rtl"] h1{letter-spacing:0;line-height:1.3}
+  h1 .dot{color:var(--yellow)}
+  .subtitle{margin-top:12px;font-size:1.0625rem;color:rgba(255,255,255,.76)}
+
+  .who{margin-top:34px;background:#fff;border:1px solid var(--line);border-inline-start:4px solid var(--yellow);border-radius:14px;padding:24px}
+  .who h2{font-size:1.375rem;line-height:1.35;color:var(--navy);text-wrap:balance}
+  .who p{margin-top:8px;font-size:1.0625rem;color:var(--grey)}
+  .who .ban{margin-top:18px;padding-top:16px;border-top:1px solid var(--line);display:flex;gap:12px;align-items:flex-start;color:var(--ink);font-weight:600}
+  .ban svg{flex:0 0 auto;margin-top:2px;color:var(--navy)}
+
+  .section-label{font-size:1.125rem;font-weight:700;color:var(--navy);margin:34px 0 8px;display:flex;align-items:center;gap:12px}
+  .section-label::after{content:"";flex:1;height:2px;background:var(--yellow);opacity:.55;border-radius:2px}
+  .checks{list-style:none}
+  .checks li{display:flex;gap:14px;align-items:flex-start;padding:13px 2px;font-size:1.0625rem;border-bottom:1px solid var(--line)}
+  .checks li:last-child{border-bottom:0}
+  .tick{flex:0 0 auto;width:26px;height:26px;display:grid;place-items:center;border-radius:8px;background:var(--navy);color:var(--yellow)}
+
+  .go{display:flex;align-items:center;justify-content:space-between;gap:18px;margin-top:22px;padding:22px 24px;background:var(--yellow);color:var(--navy);border-radius:14px;text-decoration:none;touch-action:manipulation;-webkit-tap-highlight-color:transparent;transition:transform .16s ease,box-shadow .16s ease}
+  .go b{display:block;font-size:1.375rem;line-height:1.3}
+  .go small{display:block;font-size:1rem;margin-top:2px}
+  .go:active{transform:scale(.985)}
+  @media (hover:hover){
+    .lang-btn:not(.active):hover{background:rgba(255,255,255,.16);color:#fff}
+    .back:hover{color:#fff;text-decoration:underline;text-underline-offset:4px}
+    .go:hover{transform:translateY(-2px);box-shadow:0 10px 26px -12px rgba(0,45,114,.45)}
+    .go:hover svg{transform:translateX(4px)}
+  }
+  .lang-btn:focus-visible,.back:focus-visible{outline:2px solid var(--yellow);outline-offset:3px}
+  .go:focus-visible{outline:3px solid var(--navy);outline-offset:3px}
+  footer{margin-top:40px;padding-top:20px;border-top:2px solid var(--navy);font-size:.9375rem;color:var(--grey);text-align:center}
+
+  @media (max-width:520px){
+    header{padding:36px 20px 32px}
+    .lang-switch{margin-bottom:18px}
+    .lang-btn{font-size:.8125rem;padding:6px 11px}
+    .who{padding:20px;margin-top:26px}
+    .who h2,.go b{font-size:1.25rem}
+  }
+  @media (prefers-reduced-motion:reduce){*{transition:none!important}.go:hover,.go:active,.go:hover svg{transform:none}}
 </style>
 </head>
 <body>
   <header>
-    <div class="inner">
-      <a class="back" href="./">&larr; FBU Links</a>
-      <h1>English Placement Test</h1>
-      <p class="dept">Foreign Languages · <span lang="tr">Yabancı Diller Bölümü</span></p>
+    <div class="head-inner">
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button class="lang-btn active" data-lang="en">EN</button>
+        <button class="lang-btn" data-lang="tr">TR</button>
+        <button class="lang-btn" data-lang="ar">AR</button>
+        <button class="lang-btn" data-lang="ru">RU</button>
+        <button class="lang-btn" data-lang="fa">FA</button>
+        <button class="lang-btn" data-lang="uz">UZ</button>
+      </div>
+      <a class="back" href="./"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg><span>FBU Links</span></a>
+      <h1><span data-i18n="title">English Placement Test</span><span class="dot">.</span></h1>
+      <p class="subtitle" data-i18n="dept">Foreign Languages Department</p>
     </div>
   </header>
-  <main>
-    <section class="note">
-      <h2>Note</h2>
-      <p>This form is only valid for <strong>newly registered international students enrolled in the English Preparatory Program</strong>. No other students are permitted to fill out this form. Taking photos and reproducing documents is prohibited.</p>
+
+  <main class="wrap">
+    <section class="who">
+      <h2 data-i18n="who">Only for newly registered international students enrolled in the English Preparatory Program</h2>
+      <p data-i18n="others">No other students are permitted to fill out this form.</p>
+      <p class="ban"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M5.7 5.7l12.6 12.6"/></svg><span data-i18n="ban">Taking photos and reproducing documents is prohibited.</span></p>
     </section>
-    <section class="note" lang="tr">
-      <h2>Not</h2>
-      <p>Bu form yalnızca İngilizce Hazırlık eğitimi alan <strong>yabancı uyruklu yeni kayıt öğrencileri</strong> için geçerlidir. Bunun dışındaki hiçbir öğrenci bu formu dolduramaz. Fotoğraf çekimi ve çoğaltılması yasaktır.</p>
-    </section>
-    <a class="go" href="https://forms.cloud.microsoft/r/uVsksPJxM7" target="_blank" rel="noopener">Open the form<span lang="tr">Formu aç</span></a>
+
+    <h2 class="section-label" data-i18n="before">Before you start</h2>
+    <ul class="checks">
+      <li><span data-i18n="c1">You must be registered or pre-registered as a student.</span></li>
+      <li><span data-i18n="c2">Enter your email address correctly.</span></li>
+      <li><span data-i18n="c3">Complete all questions and select your exam date.</span></li>
+      <li><span data-i18n="c4">Complete the test only once. Each English exam can be taken only once.</span></li>
+    </ul>
+
+    <a class="go" href="https://forms.cloud.microsoft/r/uVsksPJxM7" target="_blank" rel="noopener">
+      <span><b data-i18n="go">Open the form</b><small data-i18n="tab">Microsoft Forms, opens in a new tab</small></span>
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+    </a>
+    <footer data-i18n="uni">Fenerbahçe University</footer>
   </main>
+
+  <script>
+    const T = {
+      en:{title:"English Placement Test",dept:"Foreign Languages Department",who:"Only for newly registered international students enrolled in the English Preparatory Program",others:"No other students are permitted to fill out this form.",ban:"Taking photos and reproducing documents is prohibited.",before:"Before you start",c1:"You must be registered or pre-registered as a student.",c2:"Enter your email address correctly.",c3:"Complete all questions and select your exam date.",c4:"Complete the test only once. Each English exam can be taken only once.",go:"Open the form",tab:"Microsoft Forms, opens in a new tab",uni:"Fenerbahçe University"},
+      tr:{title:"İngilizce Seviye Tespit Sınavı",dept:"Yabancı Diller Bölümü",who:"Yalnızca İngilizce Hazırlık eğitimi alan yabancı uyruklu yeni kayıt öğrencileri için geçerlidir",others:"Bunun dışındaki hiçbir öğrenci bu formu dolduramaz.",ban:"Fotoğraf çekimi ve çoğaltılması yasaktır.",before:"Başlamadan önce",c1:"Öğrenci kaydınızın veya ön kaydınızın yapılmış olması gerekir.",c2:"E-posta adresinizi doğru yazın.",c3:"Tüm soruları yanıtlayın ve sınav tarihinizi seçin.",c4:"Testi yalnızca bir kez tamamlayın. Her İngilizce sınavına yalnızca bir kez girilebilir.",go:"Formu aç",tab:"Microsoft Forms, yeni sekmede açılır",uni:"Fenerbahçe Üniversitesi"},
+      ar:{title:"اختبار تحديد مستوى اللغة الإنجليزية",dept:"قسم اللغات الأجنبية",who:"فقط للطلاب الدوليين المسجلين حديثًا في برنامج اللغة الإنجليزية التحضيري",others:"لا يُسمح لأي طلاب آخرين بتعبئة هذا النموذج.",ban:"يُمنع تصوير المستندات أو نسخها.",before:"قبل أن تبدأ",c1:"يجب أن تكون مسجلًا كطالب أو أن يكون لديك تسجيل مبدئي.",c2:"أدخل بريدك الإلكتروني بشكل صحيح.",c3:"أجب عن جميع الأسئلة واختر موعد الاختبار.",c4:"أكمل الاختبار مرة واحدة فقط. لا يمكن التقدم لكل اختبار لغة إنجليزية إلا مرة واحدة.",go:"افتح النموذج",tab:"Microsoft Forms، يُفتح في علامة تبويب جديدة",uni:"جامعة فنربخشة"},
+      ru:{title:"Тест на определение уровня английского",dept:"Отделение иностранных языков",who:"Только для недавно зачисленных иностранных студентов подготовительной программы по английскому языку",others:"Другим студентам заполнять эту форму нельзя.",ban:"Фотографировать и копировать документы запрещено.",before:"Перед началом",c1:"Необходима регистрация или предварительная регистрация студента.",c2:"Укажите правильный адрес электронной почты.",c3:"Ответьте на все вопросы и выберите дату экзамена.",c4:"Пройдите тест только один раз. Каждый экзамен по английскому можно сдавать лишь однажды.",go:"Открыть форму",tab:"Microsoft Forms, откроется в новой вкладке",uni:"Университет Фенербахче"},
+      fa:{title:"آزمون تعیین سطح زبان انگلیسی",dept:"گروه زبان‌های خارجی",who:"فقط برای دانشجویان بین‌المللی تازه ثبت‌نام‌شده در دوره آمادگی زبان انگلیسی",others:"هیچ دانشجوی دیگری مجاز به پر کردن این فرم نیست.",ban:"عکس‌برداری و تکثیر مدارک ممنوع است.",before:"پیش از شروع",c1:"باید ثبت‌نام یا پیش‌ثبت‌نام دانشجویی شما انجام شده باشد.",c2:"ایمیل خود را درست وارد کنید.",c3:"به همه پرسش‌ها پاسخ دهید و تاریخ آزمون را انتخاب کنید.",c4:"آزمون را فقط یک بار انجام دهید. در هر آزمون انگلیسی فقط یک بار می‌توان شرکت کرد.",go:"باز کردن فرم",tab:"Microsoft Forms، در زبانه جدید باز می‌شود",uni:"دانشگاه فنرباغچه"},
+      uz:{title:"Ingliz tili darajasini aniqlash testi",dept:"Xorijiy tillar boʻlimi",who:"Faqat ingliz tili tayyorlov dasturiga yangi roʻyxatdan oʻtgan xalqaro talabalar uchun",others:"Boshqa talabalarga bu formani toʻldirishga ruxsat berilmaydi.",ban:"Hujjatlarni suratga olish va koʻpaytirish taqiqlanadi.",before:"Boshlashdan oldin",c1:"Talaba sifatida roʻyxatdan yoki dastlabki roʻyxatdan oʻtgan boʻlishingiz kerak.",c2:"Elektron pochta manzilingizni toʻgʻri kiriting.",c3:"Barcha savollarga javob bering va imtihon sanasini tanlang.",c4:"Testni faqat bir marta bajaring. Har bir ingliz tili imtihonini faqat bir marta topshirish mumkin.",go:"Formani ochish",tab:"Microsoft Forms, yangi oynada ochiladi",uni:"Fenerbahce Universiteti"}
+    };
+    document.querySelectorAll('.checks li').forEach(li=>li.insertAdjacentHTML('afterbegin','<span class="tick" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>'));
+    function applyLang(lang){
+      if(!T[lang]) lang='en';
+      document.querySelectorAll('[data-i18n]').forEach(el=>{el.textContent=T[lang][el.dataset.i18n]});
+      document.documentElement.lang=lang;
+      document.documentElement.dir=(lang==='ar'||lang==='fa')?'rtl':'ltr';
+      document.title=T[lang].title+' | FBU Links';
+      document.querySelectorAll('.lang-btn').forEach(b=>{const on=b.dataset.lang===lang;b.classList.toggle('active',on);b.setAttribute('aria-pressed',on)});
+      try{localStorage.setItem('fbu-lang',lang)}catch(e){}
+    }
+    document.querySelectorAll('.lang-btn').forEach(b=>b.addEventListener('click',()=>applyLang(b.dataset.lang)));
+    let saved='en';
+    try{saved=localStorage.getItem('fbu-lang')||'en'}catch(e){}
+    applyLang(saved);
+  </script>
 </body>
 </html>
